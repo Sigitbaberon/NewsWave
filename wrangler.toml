@@ -1,0 +1,23 @@
+name = "berita-nusantara"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "dist"
+
+[env.production]
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "berita-nusantara-db"
+database_id = "YOUR_DATABASE_ID_HERE"
+migrations_dir = "drizzle"
+
+[env.preview]
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "berita-nusantara-db"
+database_id = "YOUR_DATABASE_ID_HERE"
+migrations_dir = "drizzle"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "berita-nusantara-db"
+database_id = "YOUR_DATABASE_ID_HERE"
+migrations_dir = "drizzle"
